@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "status": "active",
+      "endDateTime": "2030-01-20T00:00:00Z",
+      "autoExtendDuration": "PT0S",
+      "privileged_roles": true
+    }
+  ]
+}
