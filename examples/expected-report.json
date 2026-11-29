@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "tool_version": "0.1.0-beta.1",
+  "mode": "offline-evidence",
+  "as_of": "2030-01-01T00:00:00+00:00",
+  "results": [
+    {
+      "record_number": 1,
+      "status": "active",
+      "days_to_end": 19.0,
+      "findings": [
+        {
+          "code": "expiry_approaching",
+          "severity": "warning",
+          "explanation": "Relationship end time is within the review window."
+        },
+        {
+          "code": "privileged_roles_review",
+          "severity": "warning",
+          "explanation": "Review necessity and scope of privileged roles with the authorized owner."
+        }
+      ]
+    }
+  ],
+  "limitations": "Evidence review only; no live validation or root-cause proof."
+}

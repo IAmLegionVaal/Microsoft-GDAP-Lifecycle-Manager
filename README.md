@@ -39,3 +39,7 @@ No result establishes a root cause by itself. This beta implements the documente
 ## Local export adapter
 
 `python normalize_export.py private-export.json` converts an already authorized local export to the analyzer schema. It refuses unfinished pagination, unresolved required relationships and malformed states. It makes no network requests and emits no object identities. Raw exports remain private. Inspect normalized output before sharing; resource-specific permission names are not a general anonymization guarantee. Record numbers follow export order.
+
+## Detailed operating reference
+
+[Operator guide](OPERATOR-GUIDE.md) includes evidence mappings, complete procedures, parameter and exit-code tables, the rule catalogue, troubleshooting and a real CLI-generated [synthetic result](examples/expected-report.json).
